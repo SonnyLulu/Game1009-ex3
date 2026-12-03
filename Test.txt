@@ -1,1 +1,2 @@
 Players collect gems to unlock new skills.
+These new skills will help the player progress
